@@ -1,0 +1,8 @@
+CACH CHAY WEBSITE
+
+1. Giai nen file zip.
+2. Windows: nhap dup file CHAY-WEB.bat  (Mac: mo Terminal trong thu muc nay, go: python3 server.py)
+3. Trinh duyet tu mo http://127.0.0.1:5000
+4. Bam "Dang ky" de tao tai khoan (se co san 14 ghi chu mau).
+
+Giu cua so den mo trong luc dung web. Can cai Python (python.org), nho tich "Add python.exe to PATH".

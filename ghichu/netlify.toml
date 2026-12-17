@@ -1,0 +1,3 @@
+# Chỉ dùng khi bạn kết nối Netlify với GitHub. Kéo-thả thư mục public thì không cần.
+[build]
+  publish = "public"
